@@ -176,7 +176,7 @@
         display: flex;
         align-items: center;
         flex-direction: column;
-        gap: 9em;
+        gap: 2em;
         padding: 2rem;
         border-radius: 0;
         height: 100vh;
@@ -215,7 +215,7 @@
             align-items: center;
             flex-wrap: wrap;
             position: absolute;
-            inset: 15.9em -1em;
+            inset: -2.1em -2em;
             width: 224vw;
             font-size: 0.69rem;
         }
