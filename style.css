@@ -215,7 +215,7 @@
             align-items: center;
             flex-wrap: wrap;
             position: absolute;
-            inset: -2.1em -2em;
+            inset: -2.1em -3em;
             width: 224vw;
             font-size: 0.69rem;
         }
