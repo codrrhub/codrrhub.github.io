@@ -219,5 +219,11 @@
             width: 224vw;
             font-size: 0.69rem;
         }
+
+        h2,
+        h3 {
+            height: 0;
+            width: 224vw;
+        }
     }
 }
