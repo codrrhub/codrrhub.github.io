@@ -176,7 +176,7 @@
         display: flex;
         align-items: center;
         flex-direction: column;
-        gap: 9em 0.5em;
+        gap: 9em;
         padding: 2rem;
         border-radius: 0;
         height: 100vh;
