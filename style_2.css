@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+:root {
+    --primary-bg: #030712;
+    --primary-text: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary-bg: #030712;
+        --primary-text: #ffffff;
+    }
+
+    body {
+        background-color: var(--primary-bg);
+        color: var(--primary-text);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    
+
+}

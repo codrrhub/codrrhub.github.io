@@ -22,6 +22,7 @@
         justify-content: center;
         align-items: center;
         height: 100vh;
+        overflow: hidden;
     }
 
     main {
@@ -84,5 +85,110 @@
         border: 0.1rem solid var(--hr-color);
         width: 100%;
         border-radius: 0.5rem;
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --primary-bg: #d4d4d4;
+        --primary-text: #000000;
+        --main-bg: #e2e8f0;
+        --hr-color: #cbd5e1;
+    }
+
+    body {
+        background-color: var(--primary-bg);
+        color: var(--primary-text);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    main {
+        display: grid;
+        align-items: center;
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+        background-color: var(--main-bg);
+        padding: 2rem;
+        border-radius: 0.9rem;
+        height: 90vh;
+        width: 50vw;
+    }
+
+    section {
+        justify-content: center;
+        gap: 0.5rem;
+        grid-template-columns: 1fr 3fr;
+        background-color: var(--primary-bg);
+        height: 19.5vh;
+        width: 19.5vw;
+        border-radius: 0.5rem;
+        padding: 2rem;
+        position: relative;
+        inset: 0;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+        & .video video {
+            position: absolute;
+            inset: 0;
+            height: 20vh;
+            width: 20vw;
+            border-radius: 0.5rem;
+            object-fit: cover;
+            background-color: transparent;
+            outline: none;
+            border: none;
+        }
+
+        & .description {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            position: absolute;
+            inset: 1.9em 20em;
+            width: 20vw;
+        }
+    }
+
+    h2,
+    h3 {
+        position: absolute;
+        inset: 0;
+        color: var(--primary-text);
+    }
+
+
+    hr {
+        border: 0.1rem solid var(--hr-color);
+        width: 100%;
+        border-radius: 0.5rem;
+    }
+}
+
+@media only screen and (min-width: 300px) and (max-width: 600px) {
+    body {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 110vh;
+    }
+
+    main {
+        overflow: hidden;
+        display: grid;
+        align-items: center;
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+        padding: 2rem;
+        border-radius: 0;
+        height: 900vh;
+        width: 100%;
     }
 }

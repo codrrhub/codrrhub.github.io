@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/src/output.css"> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Video Player</title>
+
+</head>
+
+<body class="m-0 p-0 bg-black text-white flex justify-center items-center">
+    <main>
+        <h1 class="text-2xl text-center tracking-wider m-20">Please play video in full screen for better experience :-
+        </h1>
+        <div class="flex justify-center items-center">
+            <div
+                class="absolute -z-10 blur-[20px] opacity-[90] w-[510px] h-[270px] animate-rotate-border bg-conic/[from_var(--angle)] from-[#ff4545] _via-[#00ff99] via-[#006aff] to-[#ff0095] rounded-lg p-2">
+            </div>
+            <div
+                class="absolute -z-10 animate-rotate-border w-[500px] h-[269px] bg-conic/[from_var(--angle)] from-[#ff4545] _via-[#00ff99] via-[#006aff] to-[#ff0095] rounded-lg p-2">
+            </div>
+            <div class="w-[489px] h-[259px] rounded-lg bg-[#1c1f2b]">
+                <video class="flex justify-center items-center w-[490px] h-[260px] rounded-[10px]"
+                    poster="./Assets/InstallationofPythonextensionvscodeinImage.png" controls autoplay>
+                    <source class="flex justify-center items-center w-[489px] h-[259px] rounded-[10px]"
+                        src="./Assets/InstallationofPythonextensionvscodeinVideo.mp4" type="video/mp4">
+                </video>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
