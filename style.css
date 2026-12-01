@@ -217,6 +217,7 @@
             position: absolute;
             inset: -2.1em -3em;
             width: 224vw;
+            height: 0;
             font-size: 0.69rem;
         }
 
